@@ -1,4 +1,4 @@
-# 🌌 Computational Astrophysics
+# Computational Astrophysics
 
 ![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
 ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?logo=scipy&logoColor=white)
@@ -21,7 +21,7 @@ A curated collection of **computational astrophysics & scientific-computing** st
 
 > Large survey datasets (e.g. multi-MB SDSS CSVs) are excluded; small sample data is included so most notebooks run out of the box.
 
-## 👤 Author
+## Author
 
-**Aldo Maretra Putra** — Astronomy student & ML practitioner
-📧 aldomaretraputra7@gmail.com · 🤗 [aldomrtr](https://huggingface.co/aldomrtr) · 🐙 [AllsHub](https://github.com/AllsHub)
+**Aldo Maretra Putra** — Astronomy undergraduate & ML/AI engineer
+[LinkedIn](https://linkedin.com/in/aldomrtr) · [GitHub](https://github.com/AllsHub)

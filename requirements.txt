@@ -1,0 +1,13 @@
+numpy
+scipy
+astropy
+matplotlib
+seaborn
+pandas
+scikit-learn
+imbalanced-learn
+emcee
+corner
+getdist
+statsmodels
+yellowbrick
